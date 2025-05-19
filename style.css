@@ -61,3 +61,7 @@ nav {
   background-color: #4a4aff;
   transition: 0.3s;
 }
+
+.leftbar li a:hover::after {
+  width: 100%;
+}
