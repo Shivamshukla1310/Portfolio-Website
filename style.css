@@ -19,13 +19,45 @@ nav {
 }
 
 .rightbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-size: 24px;
   font-weight: bold;
   color: #4a4aff;
 }
 
-.leftbar {
+.logo {
+  width: 30px;
+  height: 30px;
+}
+
+.leftbar ul {
   list-style: none;
   display: flex;
   gap: 25px;
+}
+
+.leftbar li a {
+  position: relative;
+  text-decoration: none;
+  color: #d8cecea3;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.leftbar li a:hover {
+  color: #4a4aff;
+  transform: translateY(-2px);
+}
+
+.leftbar li a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -3px;
+  background-color: #4a4aff;
+  transition: 0.3s;
 }
