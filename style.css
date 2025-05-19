@@ -1,13 +1,31 @@
 * {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Playfair Display", serif;
 }
-
-
-
 
 body {
-    font-family: "Playfair Display", serif;
+  background-color: #f4f4f4;
 }
 
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 15px 30px;
+  background-color: #ffffff;
+}
+
+.rightbar {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4a4aff;
+}
+
+.leftbar {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
